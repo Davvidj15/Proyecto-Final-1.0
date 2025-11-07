@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Concientízate del Cambio Climático</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
+</head>
+
+<body>
+    {% include 'navbar.html' %}
+
+    <header>
+        <h1>¿Quiénes Somos?</h1>
+        <p>Conocé al equipo detrás de este proyecto</p>
+    </header>
+
+    <main>
+        <section id="quienes-somos">
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos <strong>David Araque, César Caro, Federico García y Diego Guevara</strong>, un grupo de estudiantes jovenes
+                apasionados por la tecnología y la programación.
+                Formamos parte de la <strong>Academia Educativa Kodland</strong>, donde nos capacitamos en el lenguaje
+                <strong>Python , HTML</strong>
+                , en el desarrollo de proyectos web , etc .Esta pagina es una demostracion de las habilidades aprendidas hasta
+                el momento del grupo.</p>
+        </section>
+
+        <section id="porque-hacemos-esto">
+            <h2>¿Por qué hacemos esto?</h2>
+            <p>Creemos que la educación y las herramientas aprendidas durante el curso , son aptas para ponerlas aprueba
+                en un proyecto de una pagina web desde 0.Ademas de proponer una idea al mundo de un cambio para el
+                bienestar del futuro del planeta Tierra.</p>
+        </section>
+
+        <section id="nuestra-mision">
+            <h2>Nuestra misión</h2>
+            <p>Fomentar la participación activa de las comunidades en proyectos ecológicos, difundir información veraz
+                sobre el cambio climático y acompañar el proceso de transformación hacia un futuro más verde.Aprender en
+                el proceso del desarrollo de la pagina.</p>
+        </section>
+
+        <section id="nuestros-valores">
+            <h2>Nuestros valores</h2>
+            <ul>
+                <li>Compromiso</li>
+                <li>Educación</li>
+                <li>Trabajo en equipo y cooperación</li>
+                <li>Pasarla bien</li>
+                <li>Siempre mejorar</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+
+        <p>2025 Concientízate con el cambio , tu y tu gente.Muchas gracias por tu visita , esperamos volver a verte
+            pronto.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concientización del Cambio Climático</title>
+
+    <!-- En Flask, las rutas a CSS deben usar url_for -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/navbar.css') }}">
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    {% include 'navbar.html' %}
+    
+    <main>
+        <section class="intro">
+    <h1>Concientización del Cambio Climático</h1>
+    <p>Un llamado a cuidar nuestro planeta</p>
+</section>
+
+<section class="imagen-section">
+    <img src="../static/imagenes/tierra.png" width=150px alt="Manos sosteniendo el planeta" class="imagen-planeta">
+</section>
+    </main>
+</body>
+
+</html>

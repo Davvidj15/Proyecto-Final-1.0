@@ -1,0 +1,58 @@
+body { 
+    background: linear-gradient(135deg, #4a6741, #5e4d3c);
+    color: white;
+    font-size: 1.1rem; /* tamaño general del texto */
+    text-align: center;
+    padding: 3rem;
+    font-family: "Lato", sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Título principal */
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 4rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Subtítulos */
+h2, h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2rem;
+    font-weight: 300;
+    margin-top: 2rem;
+    color: #c8e6c9;
+}
+
+/* Texto normal */
+p, li {
+    font-size: 1.1rem; /* todo el texto del mismo tamaño */
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Secciones con imagen */
+.imagen-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.imagen-planeta {
+    width: 60%;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.imagen-planeta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}

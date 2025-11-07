@@ -1,0 +1,43 @@
+ body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f9fa;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* 🔹 separa izquierda y derecha */
+    background-color: #004b23;
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #9ef01a;
+    letter-spacing: 1px;
+}
+
+/* LINKS DE NAVEGACIÓN */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none; /* quita los puntos de la lista */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #9ef01a;
+}
